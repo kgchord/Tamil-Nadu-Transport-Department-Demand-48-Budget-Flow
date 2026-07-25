@@ -1,0 +1,75 @@
+demand_no,department_code,department_name,major_head,major_head_name,sub_major_head,sub_major_name,minor_head,minor_head_name,scheme_type,detailed_head,dp_code,accounts_amount,budget_estimate_py,revised_estimate_py,budget_amount,page_number
+48,01,Secretariat,2040,,00,,800,Other Expenditure,STATE_EXPENDITURE,Service or Commitment,2040 00 800 AH 34200,0,1,1,1,17
+48,01,Secretariat,2202,GENERAL EDUCATION,80,General,800,Other Expenditure,STATE_EXPENDITURE,Subsidies,2202 80 800 AA 31100,5409340,7668540,7668540,7668540,18
+48,01,Secretariat,2205,ART AND CULTURE,00,,102,Promotion of Arts and Culture,STATE_EXPENDITURE,Grants-in-Aid,2205 00 102 AE 30900,4,14,26,26,18
+48,01,Secretariat,2205,ART AND CULTURE,00,,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,2205 00 800 AD 30900,524,748,787,787,19
+48,01,Secretariat,2210,MEDICAL AND PUBLIC HEALTH,80,General,800,Other Expenditure,STATE_EXPENDITURE,Subsidies,2210 80 800 AE 31100,5857,8100,6775,6800,19
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,02,Social Welfare,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Subsidies,2235 02 190 AB 31100,228893,324000,324000,324000,20
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,800,Other Expenditure,STATE_EXPENDITURE,Subsidies,2235 60 800 AJ 31100,534,686,552,552,20
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,800,Other Expenditure,STATE_EXPENDITURE,Subsidies,2235 60 800 AS 31100,721,973,983,983,21
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,800,Other Expenditure,STATE_EXPENDITURE,Subsidies,2235 60 800 AU 31100,864,1179,1416,1179,21
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,001,Direction and Administration,STATE_EXPENDITURE,Payments for,3055 00 001 AA 33300,0,100,137,100,21
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,001,Direction and Administration,STATE_EXPENDITURE,Service or Commitment,3055 00 001 AA 34200,0,1,1,1,21
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 AE 30900,8161180,1,2683544,2500000,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 AH 30900,300000,300000,300000,300000,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 AI 30900,0,1,1,1,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 JA 30900,0,1,1,1,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Capital Assets (Charged),3055 00 800 AH 35100,0,1,1,1,23
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Other Compensations Charged,3055 00 800 AH 35152,,,,0,23
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Prizes and Awards,3055 00 800 AI 35900,38593,30000,30000,30000,23
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Grants-in-Aid,3055 00 800 AK 30900,0,1,0,0,23
+48,01,Secretariat,3075,OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,STATE_EXPENDITURE,Payments for,3075 60 800 JA 33300,10066,20883,20883,18606,24
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Salaries,3451 00 090 AG 30100,27533,44580,43564,44536,24
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Dearness Allowance,3451 00 090 AG 30300,12663,3488,3356,5041,24
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Travel Expenses,3451 00 090 AG 30400,39,122,1806,122,24
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Office Expenses,3451 00 090 AG 30500,467,475,493,493,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Advertising and,3451 00 090 AG 30800,0,1,4655,1,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Machinery and Equipments,3451 00 090 AG 31900,0,1,177,1,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Motor Vehicles,3451 00 090 AG 32100,0,6,6,6,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Payments for,3451 00 090 AG 33300,0,1,1,1,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,"Petroleum, Oil and",3451 00 090 AG 34500,190,142,209,209,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Festival Advances,3451 00 090 AG 34900,2,0,0,0,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Compensation Charged,3451 00 090 AG 35100,0,1,1,1,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Prizes and Awards,3451 00 090 AG 35900,0,2,2,2,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Cost of Books/Note,3451 00 090 AG 36800,0,1,1,1,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,STATE_EXPENDITURE,Computer and Accessories,3451 00 090 AG 37600,105,110,111,114,26
+48,01,Secretariat,5053,CAPITAL OUTLAY ON CIVIL AVIATION,02,Airports,102,Aerodromes,STATE_EXPENDITURE,Lands,5053 02 102 AB 46400,2989,90085,131027,1,27
+48,01,Secretariat,5053,CAPITAL OUTLAY ON CIVIL AVIATION,02,Airports,102,Aerodromes,STATE_EXPENDITURE,Lands,5053 02 102 AC 46400,0,1762800,751785,1,27
+48,01,Secretariat,5055,CAPITAL OUTLAY ON ROAD TRANSPORT,00,,190,Investments in Public Sector and Other Undertakings,STATE_EXPENDITURE,Investments,5055 00 190 KC 42200,30014717,6000000,6000000,1400000,28
+48,01,Secretariat,5055,CAPITAL OUTLAY ON ROAD TRANSPORT,00,,190,Investments in Public Sector and Other Undertakings,STATE_EXPENDITURE,Investments,5055 00 190 KD 42200,0,1,1,1,28
+48,01,Secretariat,5075,CAPITAL OUTLAY ON OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,STATE_EXPENDITURE,Major Works,5075 60 800 JE 41600,0,50000,50000,50000,29
+48,01,Secretariat,5075,CAPITAL OUTLAY ON OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,STATE_EXPENDITURE,Investments,5075 60 800 JE 42200,0,1,1,1,29
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AD 50200,0,0,12776634,0,30
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AE 50200,2627997,938851,1468693,1,30
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AF 50200,1718022,613763,853461,1,30
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AG 50200,2220838,793394,1496653,1,31
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AH 50200,3389401,1210863,1697020,1,31
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AI 50200,4663656,1666090,2225141,1,31
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AJ 50200,3812671,1362076,1798411,1,31
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AK 50200,3193926,1141029,1866460,1,32
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 AL 50200,3565949,1273934,1814761,1,32
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector,STATE_EXPENDITURE,Loan - Outgo,7055 00 190 JB 50200,3750000,1250000,3760200,1,32
+48,01,Secretariat,7610,LOANS FOR ROAD TRANSPORT,00,,201,House Building Advances,STATE_EXPENDITURE,Loan - Outgo,7610 00 201 BJ 50200,0,1,1,1,33
+48,02,Directorate of Motor Vehicles Maintenance,2059,PUBLIC WORKS,01,Office Buildings,053,Maintenance and Repairs,STATE_EXPENDITURE,Maintenance,2059 01 053 CF 31800,1134,1250,1250,1300,36
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Salaries,2070 00 114 AA 30100,173050,334855,295618,306691,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Dearness Allowance,2070 00 114 AA 30300,110765,27456,24280,36465,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Travel Expenses,2070 00 114 AA 30400,503,858,1010,898,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Office Expenses,2070 00 114 AA 30500,4477,3658,3708,3795,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,"Rent, Rates and Taxes",2070 00 114 AA 30600,1320,1590,1610,1613,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Advertising and,2070 00 114 AA 30800,2518,800,800,830,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Scholarships and,2070 00 114 AA 31200,1858,1861,4446,4446,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Minor Works,2070 00 114 AA 31700,0,1,1,1,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Machinery and Equipments,2070 00 114 AA 31900,50,52,52,52,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Motor Vehicles,2070 00 114 AA 32100,0,2,101,101,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Materials and Supplies,2070 00 114 AA 32400,109814,105000,151253,137500,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Payments for,2070 00 114 AA 33300,6351,9315,11776,11776,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Other Charges,2070 00 114 AA 33400,7,12,14,16,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Service or Commitment,2070 00 114 AA 34200,667,700,700,700,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,"Petroleum, Oil and",2070 00 114 AA 34500,113896,115000,115000,116000,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,"Clothing, Tentage and",2070 00 114 AA 34600,1606,1609,1609,1609,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Festival Advances,2070 00 114 AA 34900,-23,0,0,0,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Compensation Charged,2070 00 114 AA 35100,0,1,1,1,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Prizes and Awards,2070 00 114 AA 35900,4,20,20,20,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Training,2070 00 114 AA 37200,371,1570,800,1570,39
+48,02,Directorate of Motor Vehicles Maintenance,2070,PUBLIC WORKS,00,,114,Purchase and maintenance of Transport,STATE_EXPENDITURE,Computer and Accessories,2070 00 114 AA 37600,1859,783,786,803,39
+48,02,Directorate of Motor Vehicles Maintenance,4070,CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES,00,,800,Other Expenditure,STATE_EXPENDITURE,Major Works,4070 00 800 AW 41600,6594,10000,10056,0,40

@@ -1,0 +1,362 @@
+[
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "printed_total": 20000,
+    "calculated_total": 20000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2070",
+    "major_head_name": "OTHER ADMINISTRATIVE SERVICES",
+    "printed_total": 743695,
+    "calculated_total": 743695,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "printed_total": 15210000,
+    "calculated_total": 15210000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "printed_total": 19404,
+    "calculated_total": 19404,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2210",
+    "major_head_name": "",
+    "printed_total": 6000,
+    "calculated_total": 6000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2217",
+    "major_head_name": "URBAN DEVELOPMENT",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "printed_total": 30742899,
+    "calculated_total": 30742899,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "3055",
+    "major_head_name": "ROAD TRANSPORT",
+    "printed_total": 27042804,
+    "calculated_total": 27042804,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "3451",
+    "major_head_name": "SECRETARIAT - ECONOMIC SERVICES",
+    "printed_total": 76128,
+    "calculated_total": 76128,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "4070",
+    "major_head_name": "CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "5055",
+    "major_head_name": "CAPITAL OUTLAY ON ROAD TRANSPORT",
+    "printed_total": 11650002,
+    "calculated_total": 11650002,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "7055",
+    "major_head_name": "LOANS FOR ROAD TRANSPORT",
+    "printed_total": 12350009,
+    "calculated_total": 12350009,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "printed_total": 8000,
+    "calculated_total": 8000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "3075",
+    "major_head_name": "",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "FAIL",
+    "kind": "estimate"
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "printed_total": 20000,
+    "calculated_total": 20000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2070",
+    "major_head_name": "OTHER ADMINISTRATIVE SERVICES",
+    "printed_total": 742192,
+    "calculated_total": 742192,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "printed_total": 15210000,
+    "calculated_total": 15210000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "printed_total": 23907,
+    "calculated_total": 23907,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2210",
+    "major_head_name": "",
+    "printed_total": 8100,
+    "calculated_total": 8100,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2217",
+    "major_head_name": "URBAN DEVELOPMENT",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "printed_total": 30788598,
+    "calculated_total": 30788598,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "3055",
+    "major_head_name": "ROAD TRANSPORT",
+    "printed_total": 23246726,
+    "calculated_total": 23246726,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "3451",
+    "major_head_name": "SECRETARIAT - ECONOMIC SERVICES",
+    "printed_total": 76528,
+    "calculated_total": 76528,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "4070",
+    "major_head_name": "CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "5055",
+    "major_head_name": "CAPITAL OUTLAY ON ROAD TRANSPORT",
+    "printed_total": 10920636,
+    "calculated_total": 10920636,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "7055",
+    "major_head_name": "LOANS FOR ROAD TRANSPORT",
+    "printed_total": 7705932,
+    "calculated_total": 7705932,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "printed_total": 8500,
+    "calculated_total": 8500,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "revised"
+  },
+  {
+    "major_head": "3075",
+    "major_head_name": "",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "FAIL",
+    "kind": "revised"
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "printed_total": 19560,
+    "calculated_total": 19560,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2070",
+    "major_head_name": "OTHER ADMINISTRATIVE SERVICES",
+    "printed_total": 732448,
+    "calculated_total": 732448,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "printed_total": 16510000,
+    "calculated_total": 16510000,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "printed_total": 8657,
+    "calculated_total": 8657,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2210",
+    "major_head_name": "",
+    "printed_total": 7864,
+    "calculated_total": 7864,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "printed_total": 32409080,
+    "calculated_total": 32409080,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "3055",
+    "major_head_name": "ROAD TRANSPORT",
+    "printed_total": 22578057,
+    "calculated_total": 22578057,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "3451",
+    "major_head_name": "SECRETARIAT - ECONOMIC SERVICES",
+    "printed_total": 71645,
+    "calculated_total": 71645,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "4070",
+    "major_head_name": "CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES",
+    "printed_total": 0,
+    "calculated_total": 0,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "5055",
+    "major_head_name": "CAPITAL OUTLAY ON ROAD TRANSPORT",
+    "printed_total": 20354802,
+    "calculated_total": 20354802,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "7055",
+    "major_head_name": "LOANS FOR ROAD TRANSPORT",
+    "printed_total": 13599868,
+    "calculated_total": 13599868,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "printed_total": 8500,
+    "calculated_total": 8500,
+    "difference": 0,
+    "status": "PASS",
+    "kind": "accounts"
+  }
+]

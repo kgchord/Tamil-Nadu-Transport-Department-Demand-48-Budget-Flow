@@ -1,0 +1,210 @@
+{
+  "Demand": {
+    "48": {
+      "2202": {
+        "80": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 15000000
+            }
+          }
+        }
+      },
+      "2205": {
+        "00": {
+          "102": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 0
+            }
+          },
+          "800": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 2934
+            }
+          }
+        }
+      },
+      "2210": {
+        "80": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 5985
+            }
+          }
+        }
+      },
+      "2217": {
+        "05": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 1442600
+            }
+          }
+        }
+      },
+      "2235": {
+        "02": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 30231151
+            }
+          }
+        },
+        "60": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 3021
+            }
+          },
+          "902": {
+            "STATE_EXPENDITURE": {
+              "INTER-ACCOUNT_TRANSFERS": 0
+            }
+          }
+        }
+      },
+      "3055": {
+        "00": {
+          "001": {
+            "STATE_EXPENDITURE": {
+              "PAYMENTS_FOR": 165
+            }
+          },
+          "190": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 18396037
+            }
+          },
+          "800": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 349946
+            }
+          },
+          "902": {
+            "STATE_EXPENDITURE": {
+              "INTER-ACCOUNT_TRANSFERS": 0
+            }
+          }
+        }
+      },
+      "3075": {
+        "60": {
+          "902": {
+            "STATE_EXPENDITURE": {
+              "INTER-ACCOUNT_TRANSFERS": 967
+            }
+          },
+          "911": {
+            "STATE_EXPENDITURE": {
+              "DEDUCT-RECOVERIES": -967
+            }
+          }
+        }
+      },
+      "3451": {
+        "00": {
+          "090": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 43382,
+              "DEARNESS_ALLOWANCE": 16285,
+              "TRAVEL_EXPENSES": 400,
+              "OFFICE_EXPENSES": 594,
+              "ADVERTISING_AND": 2597,
+              "MACHINERY_AND": 95,
+              "MOTOR_VEHICLES": 0,
+              "PAYMENTS_FOR": 882,
+              "PETROLEUM,_OIL_AND": 111,
+              "FESTIVAL_ADVANCES": 25,
+              "PRIZES_AND_AWARDS": 0,
+              "COST_OF_BOOKS/NOTE": 0,
+              "COMPUTER_AND": 162,
+              "MISCELLANEOUS": 2722
+            }
+          }
+        }
+      },
+      "5055": {
+        "00": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "INVESTMENTS": 6687082
+            }
+          }
+        }
+      },
+      "7055": {
+        "00": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "OUTGO": 4124273
+            }
+          }
+        }
+      },
+      "7610": {
+        "00": {
+          "201": {
+            "STATE_EXPENDITURE": {
+              "OUTGO": 0
+            }
+          }
+        }
+      },
+      "2059": {
+        "01": {
+          "053": {
+            "STATE_EXPENDITURE": {
+              "MAINTENANCE": 14992
+            }
+          }
+        }
+      },
+      "2070": {
+        "00": {
+          "114": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 235701,
+              "DEARNESS_ALLOWANCE": 99026,
+              "TRAVEL_EXPENSES": 859,
+              "OFFICE_EXPENSES": 4006,
+              "RENT,_RATES_AND_TAXES": 2206,
+              "ADVERTISING_AND": 815,
+              "SCHOLARSHIPS_AND": 8614,
+              "MINOR_WORKS": 0,
+              "MACHINERY_AND": 36,
+              "MOTOR_VEHICLES": 18,
+              "MATERIALS_AND_SUPPLIES": 167768,
+              "PAYMENTS_FOR": 24632,
+              "OTHER_CHARGES": 9,
+              "SERVICE_OR_COMMITMENT": 539,
+              "PETROLEUM,_OIL_AND": 175140,
+              "CLOTHING,_TENTAGE_AND": 1104,
+              "FESTIVAL_ADVANCES": -96,
+              "COMPENSATION_CHARGED": 0,
+              "VOTED": 0,
+              "PRIZES_AND_AWARDS": 2,
+              "TRAINING": 843,
+              "COMPUTER_AND": 775,
+              "DEDUCT-RECOVERIES": 0,
+              "NETWORKING_AND": 0
+            }
+          },
+          "911": {
+            "STATE_EXPENDITURE": {
+              "DEDUCT-RECOVERIES": -1027
+            }
+          }
+        }
+      },
+      "4070": {
+        "00": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "Demand": {
+    "48": {
+      "2040": {
+        "00": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SERVICE_OR_COMMITMENT": 0
+            }
+          }
+        }
+      },
+      "2202": {
+        "80": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 4800000
+            }
+          }
+        }
+      },
+      "2205": {
+        "00": {
+          "102": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 0
+            }
+          },
+          "800": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 582
+            }
+          }
+        }
+      },
+      "2210": {
+        "80": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 1800
+            }
+          }
+        }
+      },
+      "2235": {
+        "02": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 0
+            }
+          }
+        },
+        "60": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "SUBSIDIES": 2026
+            }
+          }
+        }
+      },
+      "3055": {
+        "00": {
+          "001": {
+            "STATE_EXPENDITURE": {
+              "PAYMENTS_FOR": 712,
+              "SERVICE_OR_COMMITMENT": 0
+            }
+          },
+          "190": {
+            "STATE_EXPENDITURE": {
+              "GRANTS-IN-AID": 2867200
+            }
+          },
+          "800": {
+            "STATE_EXPENDITURE": {
+              "COMPENSATION_CHARGED": 0,
+              "PRIZES_AND_AWARDS": 27800,
+              "GRANTS-IN-AID": 0
+            }
+          }
+        }
+      },
+      "3075": {
+        "60": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "PAYMENTS_FOR": 14000
+            }
+          }
+        }
+      },
+      "3451": {
+        "00": {
+          "090": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 16326,
+              "DEARNESS_ALLOWANCE": 16013,
+              "TRAVEL_EXPENSES": 0,
+              "OFFICE_EXPENSES": 403,
+              "ADVERTISING_AND": 0,
+              "MACHINERY_AND_EQUIPMENTS": 0,
+              "MOTOR_VEHICLES": 0,
+              "PAYMENTS_FOR": 0,
+              "PETROLEUM,_OIL_AND": 91,
+              "FESTIVAL_ADVANCES": 1,
+              "COMPENSATION_CHARGED": 0,
+              "PRIZES_AND_AWARDS": 6,
+              "COST_OF_BOOKS/NOTE": 0,
+              "COMPUTER_AND_ACCESSORIES": 87
+            }
+          }
+        }
+      },
+      "4070": {
+        "00": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "LANDS_CHARGED": 1699,
+              "MAJOR_WORKS": 0,
+              "INTER-ACCOUNT_TRANSFERS": 4623
+            }
+          }
+        }
+      },
+      "5053": {
+        "02": {
+          "102": {
+            "STATE_EXPENDITURE": {
+              "LANDS": 0
+            }
+          }
+        }
+      },
+      "5055": {
+        "00": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "INVESTMENTS": 1500000,
+              "GRANTS-IN-AID": 0
+            }
+          }
+        }
+      },
+      "5075": {
+        "60": {
+          "800": {
+            "STATE_EXPENDITURE": {
+              "MAJOR_WORKS": 0,
+              "INVESTMENTS": 0
+            }
+          }
+        }
+      },
+      "7055": {
+        "00": {
+          "190": {
+            "STATE_EXPENDITURE": {
+              "AB_WAYS_AND_MEANS_ADVANCES_TO_ROAD_TRANSPORT_CORPORATIONS": 2840000,
+              "JB_SHORT_TERM_LOAN_TO_STATE_TRANSPORT_UNDERTAKINGS": 3170000
+            }
+          }
+        }
+      },
+      "7610": {
+        "00": {
+          "201": {
+            "STATE_EXPENDITURE": {
+              "BJ_LOANS_TO_SECRETARIAT_EMPLOYEES_FOR_CONSTRUCTION_OF_HOUSES_-_TRANSPORT_DEPARTMENT": 0
+            }
+          }
+        }
+      },
+      "2059": {
+        "01": {
+          "053": {
+            "STATE_EXPENDITURE": {
+              "MAINTENANCE": 1112
+            }
+          }
+        }
+      },
+      "2070": {
+        "00": {
+          "114": {
+            "STATE_EXPENDITURE": {
+              "SALARIES": 124348,
+              "DEARNESS_ALLOWANCE": 130887,
+              "TRAVEL_EXPENSES": 373,
+              "OFFICE_EXPENSES": 3165,
+              "RENT,_RATES_AND_TAXES": 1488,
+              "ADVERTISING_AND": 500,
+              "SCHOLARSHIPS_AND": 669,
+              "MINOR_WORKS": 0,
+              "MACHINERY_AND_EQUIPMENTS": 42,
+              "MOTOR_VEHICLES": 2,
+              "MATERIALS_AND_SUPPLIES": 96063,
+              "PAYMENTS_FOR": 2467,
+              "OTHER_CHARGES": 7,
+              "SERVICE_OR_COMMITMENT": 668,
+              "PETROLEUM,_OIL_AND": 73285,
+              "CLOTHING,_TENTAGE_AND": 1355,
+              "FESTIVAL_ADVANCES": -65,
+              "COMPENSATION_CHARGED": 0,
+              "PRIZES_AND_AWARDS": 10,
+              "TRAINING": 10,
+              "COMPUTER_AND_ACCESSORIES": 954
+            }
+          }
+        }
+      }
+    }
+  }
+}

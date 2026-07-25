@@ -1,0 +1,33 @@
+Dataset License — CC0 1.0 Universal (Public Domain Dedication)
+================================================================
+
+This applies to the structured dataset in this repository: the contents of
+input/ (source PDFs, as reproduced from public Government of Tamil Nadu
+publications) and output/ (the CSV, JSON, XLSX, and SQLite files derived
+from them).
+
+To the extent possible under law, the compiler of this dataset has waived
+all copyright and related or neighboring rights to the structured data
+files in output/. This work is published from the United States and offered
+worldwide under CC0 1.0 Universal:
+
+    https://creativecommons.org/publicdomain/zero/1.0/
+
+You may copy, modify, distribute, and use this data, even for commercial
+purposes, without asking permission.
+
+A note on the underlying source documents
+------------------------------------------
+The PDFs in input/ are Demand for Grants budget documents published by the
+Government of Tamil Nadu, Transport Department (Demand No. 48). They
+remain the property of the Government of Tamil Nadu and are included here
+because they are public records; no claim of ownership is made over them.
+CC0 applies only to the structured/derived data files this repository adds
+on top of them.
+
+No warranty
+-----------
+This dataset is provided "as is," without warranty of any kind. Known
+caveats (metadata parsing artifacts, validation exceptions) are disclosed
+in README.md — read that before treating any top-line total as
+authoritative.

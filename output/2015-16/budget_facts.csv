@@ -1,0 +1,71 @@
+demand_no,department_code,department_name,major_head,major_head_name,sub_major_head,sub_major_name,minor_head,minor_head_name,scheme_type,detailed_head,dp_code,accounts_amount,budget_estimate_py,revised_estimate_py,budget_amount,page_number
+48,01,Secretariat,2040,,00,,800,Other Expenditure,NON_PLAN,Service or Commitment Charges,2040 00 800 AH 4200,0,0,1,1,18
+48,01,Secretariat,2202,GENERAL EDUCATION,80,General,800,Other Expenditure,NON_PLAN,Subsidies,2202 80 800 AA 1107,6225559,3230000,4480000,4800000,18
+48,01,Secretariat,2205,ART AND CULTURE,00,,102,Promotion of Arts and Culture,NON_PLAN,Grants-in-Aid,2205 00 102 AE 0907,0,7,10,7,19
+48,01,Secretariat,2205,ART AND CULTURE,00,,800,Other Expenditure,NON_PLAN,Grants-in-Aid,2205 00 800 AD 0909,703,852,571,852,19
+48,01,Secretariat,2210,MEDICAL AND PUBLIC HEALTH,80,General,800,Other Expenditure,NON_PLAN,Subsidies,2210 80 800 AE 1109,3598,1800,1800,1800,20
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,800,Other Expenditure,NON_PLAN,Subsidies,2235 60 800 AJ 1104,834,2000,1533,2000,20
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,800,Other Expenditure,NON_PLAN,Subsidies,2235 60 800 AS 1106,1258,3000,769,3000,21
+48,01,Secretariat,2235,SOCIAL SECURITY AND WELFARE,60,Other Social Security and Welfare Programmes,800,Other Expenditure,NON_PLAN,Subsidies,2235 60 800 AU 1102,408,17600,613,17600,21
+48,01,Secretariat,3053,CIVIL AVIATION,80,General,003,Training and Education,NON_PLAN,Grants-in-Aid,3053 80 003 AA 0901,752,752,752,752,21
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,001,Direction and Administration,NON_PLAN,Payments for Professional and Special Services,3055 00 001 AA 3308,293,250,250,250,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,001,Direction and Administration,NON_PLAN,Service or Commitment Charges,3055 00 001 AA 4209,0,0,1,1,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Sector and Other Undertakings,NON_PLAN,Grants-in-Aid,3055 00 190 AE 0902,5000000,5000000,6000000,5000000,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Sector and Other Undertakings,NON_PLAN,Grants-in-Aid,3055 00 190 AH 0906,200000,200000,200000,200000,22
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Sector and Other Undertakings,NON_PLAN,Grants-in-Aid,3055 00 190 AI 0904,0,1,1,1,23
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Sector and Other Undertakings,STATE_PLAN,Grants-in-Aid,3055 00 190 JA 0901,0,1,1,1,23
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Sector and Other Undertakings,STATE_PLAN,Grants-in-Aid,3055 00 190 JB 0909,150000,0,0,0,23
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Other Expenditure,NON_PLAN,Compensation,3055 00 800 AH 5102,0,1,1,1,24
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Other Expenditure,NON_PLAN,Prizes and Awards,3055 00 800 AI 5904,16004,27800,27800,27800,24
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Other Expenditure,NON_PLAN,Grants-in-Aid,3055 00 800 AK 0905,0,1,1,1,24
+48,01,Secretariat,3075,OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure SCHEMES IN THE TWELFTH FIVE YEAR PLAN,STATE_PLAN,Payments for Professional and Special Services,3075 60 800 JA 3309,47068,1,14000,14000,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Salaries,3451 00 090 AG 0106,15481,18279,17560,18279,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Dearness Allowance,3451 00 090 AG 0302,11331,15389,15833,17697,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Travel Expenses,3451 00 090 AG 0400,21,51,51,51,25
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Office Expenses,3451 00 090 AG 0508,396,440,430,430,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Advertising and Publicity,3451 00 090 AG 0802,0,1,1,1,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Machinery and Equipments,3451 00 090 AG 1909,0,248,248,1,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Motor Vehicles,3451 00 090 AG 2104,0,6,6,6,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Payments for Professional and Special Services,3451 00 090 AG 3309,26,50,1,1,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,"Petroleum, Oil and Lubricant",3451 00 090 AG 4504,132,150,150,150,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Festival Advances,3451 00 090 AG 4906,-26,0,0,0,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Compensation,3451 00 090 AG 5101,0,1,1,1,26
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Prizes and Awards,3451 00 090 AG 5905,10,2,2,2,27
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,"Cost of Books/Note Books/Slates, etc.",3451 00 090 AG 6806,0,1,1,1,27
+48,01,Secretariat,3451,SECRETARIAT - ECONOMIC SERVICES,00,,090,Secretariat,NON_PLAN,Computer and Accessories,3451 00 090 AG 7609,992,94,94,94,27
+48,01,Secretariat,5053,CAPITAL OUTLAY ON CIVIL AVIATION,02,Airports,102,Aerodromes,NON_PLAN,Lands,5053 02 102 AA 6405,0,1,1,1,28
+48,01,Secretariat,5053,CAPITAL OUTLAY ON CIVIL AVIATION,80,General,003,Training and Education SCHEMES IN THE TWELFTH FIVE YEAR PLAN,STATE_PLAN,Lands,5053 80 003 JA 6402,0,1,1,1,28
+48,01,Secretariat,5053,CAPITAL OUTLAY ON CIVIL AVIATION,80,General,004,Research and Development,,Payments for Professional and Special Services,5053 80 004 JA 3305,0,1,1,1,28
+48,01,Secretariat,5055,CAPITAL OUTLAY ON ROAD TRANSPORT,00,,190,Investments in Public Sector and Other Undertakings,,Investments,5055 00 190 KC 2204,3500000,1,3530000,1500000,29
+48,01,Secretariat,5055,CAPITAL OUTLAY ON ROAD TRANSPORT,00,,190,Investments in Public Sector and Other Undertakings,,Investments,5055 00 190 KD 2202,0,1,1,1,29
+48,01,Secretariat,5075,CAPITAL OUTLAY ON OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,,Major Works,5075 60 800 JE 1603,0,2000000,2000000,2000000,30
+48,01,Secretariat,5075,CAPITAL OUTLAY ON OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,,Investments,5075 60 800 JE 2200,0,1,1,1,30
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector and Other Undertakings,NON_PLAN,AB Ways and Means Advances to Road Transport Corporations,7055 00 190 AB 0008,243950,1,397300,1,30
+48,01,Secretariat,7055,LOANS FOR ROAD TRANSPORT,00,,190,Loans to Public Sector and Other Undertakings,STATE_PLAN,JB Short term loan to State Transport Undertakings,7055 00 190 JB 0009,0,1,820000,1250000,30
+48,01,Secretariat,7610,LOANS FOR ROAD TRANSPORT,00,,201,House Building Advances,NON_PLAN,BJ Loans to Secretariat Employees for construction of houses - Transport Department,7610 00 201 BJ 0003,0,1,1,1,31
+48,02,Directorate of Motor Vehicles Maintenance,2059,PUBLIC WORKS,01,Office Buildings,053,Maintenance and Repairs,NON_PLAN,Maintenance,2059 01 053 CF 1806,1191,1200,1200,1250,35
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Salaries,2070 00 114 AA 0109,132062,191309,164387,182455,36
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Dearness Allowance,2070 00 114 AA 0305,102680,168151,156374,183192,36
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Travel Expenses,2070 00 114 AA 0403,535,745,608,745,36
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Office Expenses,2070 00 114 AA 0501,2644,3206,3288,3299,36
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,"Rent, Rates and Taxes",2070 00 114 AA 0609,1202,1666,1666,1668,36
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Advertising and Publicity,2070 00 114 AA 0805,1062,1000,1000,1000,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Scholarships and Stipends,2070 00 114 AA 1206,173,630,630,630,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Machinery and Equipments,2070 00 114 AA 1902,989,78,78,78,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Motor Vehicles,2070 00 114 AA 2107,615,751,850,1,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Materials and Supplies,2070 00 114 AA 2401,82114,77500,82500,82500,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Payments for Professional and Special Services,2070 00 114 AA 3302,906,941,1361,1361,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Other Charges,2070 00 114 AA 3400,3,5,5,5,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Service or Commitment Charges,2070 00 114 AA 4203,1522,523,1280,1380,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,"Petroleum, Oil and Lubricant",2070 00 114 AA 4507,72830,110000,80000,85000,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,"Clothing, Tentage and Stores",2070 00 114 AA 4605,878,900,900,900,37
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Festival Advances,2070 00 114 AA 4909,361,0,0,0,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Compensation,2070 00 114 AA 5104,0,1,1,1,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Prizes and Awards,2070 00 114 AA 5908,24,94,94,99,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Training,2070 00 114 AA 7200,18,1,10,11,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,114,Purchase and Maintenance of transport,NON_PLAN,Computer and Accessories,2070 00 114 AA 7602,592,741,901,901,38
+48,02,Directorate of Motor Vehicles Maintenance,2070,OTHER ADMINISTRATIVE SERVICES,00,,911,Deduct - Recoveries of Overpayments SCHEMES IN THE TWELFTH FIVE YEAR PLAN,STATE_PLAN,Deduct-Recoveries,2070 00 911 JA 7701,-10,0,0,0,39
+48,02,Directorate of Motor Vehicles Maintenance,4070,CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES,00,,800,Other Expenditure,NON_PLAN,Major Works,4070 00 800 AW 1605,0,1501,1500,1,40
+48,02,Directorate of Motor Vehicles Maintenance,4070,CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES,00,,800,Other Expenditure,STATE_PLAN,Inter-Account Transfers,4070 00 800 JA 3000,252,0,0,0,40
+48,02,Directorate of Motor Vehicles Maintenance,4070,CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES,00,,800,Other Expenditure,STATE_PLAN,Inter-Account Transfers,4070 00 800 JB 3008,3,0,0,0,40
+48,02,Directorate of Motor Vehicles Maintenance,4070,CAPITAL OUTLAY ON OTHER ADMINISTRATIVE SERVICES,00,,800,Other Expenditure,STATE_PLAN,Major Works,4070 00 800 JE 1602,1646,0,0,0,40

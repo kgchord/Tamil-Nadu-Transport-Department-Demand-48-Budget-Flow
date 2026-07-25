@@ -1,0 +1,122 @@
+[
+  {
+    "major_head": "2040",
+    "major_head_name": "TAXES ON SALES, TRADE ETC.",
+    "accounts_amount": 0,
+    "budget_estimate_py": 1,
+    "revised_estimate_py": 0,
+    "printed_total": 0
+  },
+  {
+    "major_head": "2059",
+    "major_head_name": "PUBLIC WORKS",
+    "accounts_amount": 1287,
+    "budget_estimate_py": 1300,
+    "revised_estimate_py": 1350,
+    "printed_total": 1350
+  },
+  {
+    "major_head": "2070",
+    "major_head_name": "OTHER ADMINISTRATIVE SERVICES",
+    "accounts_amount": 631175,
+    "budget_estimate_py": 654678,
+    "revised_estimate_py": 690865,
+    "printed_total": 655155
+  },
+  {
+    "major_head": "2202",
+    "major_head_name": "GENERAL EDUCATION",
+    "accounts_amount": 12748539,
+    "budget_estimate_py": 29982300,
+    "revised_estimate_py": 13000000,
+    "printed_total": 13000000
+  },
+  {
+    "major_head": "2205",
+    "major_head_name": "ART AND CULTURE",
+    "accounts_amount": 0,
+    "budget_estimate_py": 2604,
+    "revised_estimate_py": 2604,
+    "printed_total": 2604
+  },
+  {
+    "major_head": "2210",
+    "major_head_name": "",
+    "accounts_amount": 8645,
+    "budget_estimate_py": 7956,
+    "revised_estimate_py": 8000,
+    "printed_total": 8000
+  },
+  {
+    "major_head": "2235",
+    "major_head_name": "SOCIAL SECURITY AND WELFARE",
+    "accounts_amount": 457520,
+    "budget_estimate_py": 104700,
+    "revised_estimate_py": 525200,
+    "printed_total": 7225201
+  },
+  {
+    "major_head": "3055",
+    "major_head_name": "ROAD TRANSPORT",
+    "accounts_amount": 2771791,
+    "budget_estimate_py": 3280300,
+    "revised_estimate_py": 3280001,
+    "printed_total": 7820001
+  },
+  {
+    "major_head": "3075",
+    "major_head_name": "OTHER TRANSPORT SERVICES",
+    "accounts_amount": 13524,
+    "budget_estimate_py": 1,
+    "revised_estimate_py": 1,
+    "printed_total": 1
+  },
+  {
+    "major_head": "3451",
+    "major_head_name": "SECRETARIAT - ECONOMIC SERVICES",
+    "accounts_amount": 52846,
+    "budget_estimate_py": 53982,
+    "revised_estimate_py": 61863,
+    "printed_total": 56814
+  },
+  {
+    "major_head": "5053",
+    "major_head_name": "CAPITAL OUTLAY ON CIVIL AVIATION",
+    "accounts_amount": 977604,
+    "budget_estimate_py": 1045518,
+    "revised_estimate_py": 15705997,
+    "printed_total": 15709271
+  },
+  {
+    "major_head": "5055",
+    "major_head_name": "CAPITAL OUTLAY ON ROAD TRANSPORT",
+    "accounts_amount": 9020600,
+    "budget_estimate_py": 1920003,
+    "revised_estimate_py": 1720909,
+    "printed_total": 5965609
+  },
+  {
+    "major_head": "5075",
+    "major_head_name": "CAPITAL OUTLAY ON OTHER TRANSPORT SERVICES",
+    "accounts_amount": 0,
+    "budget_estimate_py": 1,
+    "revised_estimate_py": 1,
+    "printed_total": 1
+  },
+  {
+    "major_head": "7055",
+    "major_head_name": "LOANS FOR ROAD TRANSPORT",
+    "accounts_amount": 12995248,
+    "budget_estimate_py": 7680000,
+    "revised_estimate_py": 4515000,
+    "printed_total": 4515000
+  },
+  {
+    "major_head": "7610",
+    "major_head_name": "LOANS TO GOVERNMENT SERVANTS ETC.",
+    "accounts_amount": 2500,
+    "budget_estimate_py": 3750,
+    "revised_estimate_py": 1,
+    "printed_total": 2001
+  }
+]
