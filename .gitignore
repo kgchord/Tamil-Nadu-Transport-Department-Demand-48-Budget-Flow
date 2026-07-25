@@ -1,6 +1,7 @@
 # This repository publishes the structured budget dataset only — the
 # extraction code and its dependencies stay local and are not tracked here.
 src/
+tests/
 requirements.txt
 
 # Per-run logs are noisy and not part of the dataset.
