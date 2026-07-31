@@ -72,9 +72,8 @@
             }
           },
           "800": {
-            "UNKNOWN": {
-              "CAPITAL_ASSETS_(CHARGED)": 1,
-              "OTHER_COMPENSATIONS_CHARGED": 0,
+            "STATE_EXPENDITURE": {
+              "COMPENSATION_CHARGED": 1,
               "PRIZES_AND_AWARDS": 30000,
               "GRANTS-IN-AID": 1
             }

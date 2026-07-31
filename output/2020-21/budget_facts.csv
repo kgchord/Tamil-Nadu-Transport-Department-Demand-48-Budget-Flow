@@ -18,9 +18,8 @@ demand_no,department_code,department_name,major_head,major_head_name,sub_major_h
 48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 AH 30900,300000,300000,300000,300000,24
 48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 AI 30900,0,1,0,0,24
 48,01,Secretariat,3055,ROAD TRANSPORT,00,,190,Assistance to Public Undertakings,STATE_EXPENDITURE,Grants-in-Aid,3055 00 190 JA 30900,0,1,0,0,24
-48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Capital Assets (Charged),3055 00 800 AH 35100,0,1,0,0,25
-48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Other Compensations Charged,3055 00 800 AH 35152,,0,0,0,25
-48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Compensation,,Prizes and Awards,3055 00 800 AI 35900,30000,30000,0,0,25
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Other Expenditure,STATE_EXPENDITURE,Compensation Charged,3055 00 800 AH 35100,0,1,0,0,25
+48,01,Secretariat,3055,ROAD TRANSPORT,00,,800,Other Expenditure,STATE_EXPENDITURE,Prizes and Awards,3055 00 800 AI 35900,30000,30000,0,0,25
 48,01,Secretariat,3075,OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,STATE_EXPENDITURE,Payments for,3075 60 800 JA 33300,12000,18606,16824,18606,26
 48,01,Secretariat,3075,OTHER TRANSPORT SERVICES,60,Others,800,Other Expenditure,STATE_EXPENDITURE,Grants-in-Aid,3075 60 800 JB 30900,0,0,1675,375,26
 48,01,Secretariat,3075,OTHER TRANSPORT SERVICES,60,Others,902,Deduct - Amount met from Reserve Fund / Deposit Account,STATE_EXPENDITURE,Inter-Account Transfers,3075 60 902 JA 33000,0,0,-1675,-375,26

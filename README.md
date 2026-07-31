@@ -90,6 +90,42 @@ are fixed; every year has been re-parsed and re-consolidated. Rows affected
 by (1)/(2) were concentrated in 2018-19, 2019-20, and 2020-21 (Major Head
 2070 in particular); other years were unaffected by that pair.
 
+**Four more extraction bugs found and fixed (2026-07-31).** Found in
+sibling departments sharing this same parsing code, then backported here:
+(4) the repeated page banner's demand-number cell sometimes prints a short
+duplicate pure-digit fragment landing in the *label* column's x-range; a
+bare digit-only "row start" wrongly satisfied the old "starts a new
+Detailed Head" check, corrupting the indentation baseline and causing a
+*demoted* (dropped, not duplicated) Detailed Head aggregate; (5) a Minor
+Head's very first Detailed Head, appearing right after a fresh scheme_type
+declaration, could be misidentified as a second Minor Head header (both
+conditions look identical via `scheme_baseline_x is None` alone) —
+corrupting tracked state and double-counting the following Object Head,
+fixed by also requiring `scheme_type is None`; (6) the repeated page
+banner's connecting hyphen sometimes renders as its own isolated fragment
+landing in the *value* column; since a bare "-" also legitimately means
+"nil" in real cells, it couldn't be filtered as noise outright, so it was
+misread as "a row with real amounts," resetting the baseline and
+double-counting a page-final aggregate's already-counted child; (7) a bare
+Charged/Voted aggregate row with a "00"-suffixed object code has no real
+label position to seed the indentation baseline with, so its Object Head
+children (printed afterward as ordinary rows, e.g. 30101-30108 under 30100)
+established their own baseline and got double-counted as if independent
+Detailed Heads — fixed by tracking the aggregate's object-code prefix
+explicitly. All four are fixed; every year has been re-parsed and
+re-consolidated. Of the four, only (7) actually fired on this department's
+PDFs: object code `3055 00 800 AH 35100` ("Compensation Charged", a "00"
+aggregate) had its child `35152` double-counted in both the 2019-20 and
+2020-21 documents; both are now correctly merged into the single aggregate
+row. That child's current-year amount was 0 in both years, so the fix
+changed the total `budget_facts` row count (930 → 928 across the dataset)
+without moving any validated total — the PASS/FAIL counts below are
+unchanged from before this backport. Bugs (4), (5), and (6) depend on PDF
+rendering quirks that did not occur anywhere in this department's 12 source
+documents, so they had no effect here; they're backported anyway since the
+underlying defect is in the shared parsing code and could affect a future
+edition.
+
 **Validation status.** Own-document Major Head checks: 178/180 (99.4%) —
 the 2 misses are a harmless validator artifact, not a data error: Major
 Head 2217 in 2016-17 and Major Head 3075 in 2025-26 each have a real

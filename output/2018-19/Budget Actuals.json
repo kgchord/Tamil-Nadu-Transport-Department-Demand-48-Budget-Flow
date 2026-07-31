@@ -84,9 +84,8 @@
             }
           },
           "800": {
-            "UNKNOWN": {
-              "CAPITAL_ASSETS_(CHARGED)": 0,
-              "OTHER_COMPENSATIONS_CHARGED": 0,
+            "STATE_EXPENDITURE": {
+              "COMPENSATION_CHARGED": 0,
               "PRIZES_AND_AWARDS": 30000
             }
           }
